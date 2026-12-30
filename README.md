@@ -1,3 +1,8 @@
+```python
+>>> reflect("why am i building exocortex?")
+"to make this function available everywhere."
+```
+
 # exocortex
 
 **a second cortex for people who refuse to be the glue.**
